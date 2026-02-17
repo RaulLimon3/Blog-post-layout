@@ -98,3 +98,34 @@ img {
 .post-text .text {
     margin-bottom: 1rem;
 }
+
+@media screen and (min-width: 768px) {
+    .post {
+        max-width: 1100px;
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        column-gap: 3rem;
+    }
+
+    .post-title {
+        font-size: 2.5rem;
+    }
+
+    .post-heading {
+        grid-column: 1 / -1;
+    }
+
+    .post-information {
+        grid-column: 1 / -1;
+    }
+
+    .post-blockquote {
+        text-align: center;
+        font-size: 1rem;
+        max-width: 90%;
+    }
+
+    .post-text {
+        font-size: 1.125rem;
+    }
+}
